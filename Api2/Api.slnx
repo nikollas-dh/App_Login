@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Login/Login/Login.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="Api2/Api.csproj" />
+</Solution>

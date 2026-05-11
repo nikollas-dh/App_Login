@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "Novo Perfil",
+    "Projects": [
+      {
+        "Path": "Api2\\Api.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "..\\Login\\Login\\Login.csproj",
+        "Action": "Start",
+        "DebugTarget": "Tablet 420-DPI 7.4in - API 36.0 (Android 16.0 – API 36)"
+      }
+    ]
+  }
+]

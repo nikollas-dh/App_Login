@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Login.MainPage"
+             Title="Owner / Manager App"
+             >
+
+    <ScrollView>
+        <VerticalStackLayout VerticalOptions="Center">
+            <Border WidthRequest="500" HeightRequest="700" Stroke="Black" StrokeThickness="1" >
+                <StackLayout VerticalOptions="Start" HorizontalOptions="Center">
+                    <Image Source="logo.png"  HeightRequest="80" Margin="0,80,0,40"/>
+                    <Label Text="Please login to the system" Margin="50,0,0,0" FontFamily="Gotham-Medium" FontAttributes="Bold" FontSize="Medium"/>
+                    <Entry Placeholder="Username" WidthRequest="300" Margin="0,80,0,20" x:Name="txtUsername"/>
+                    <Entry Placeholder="Password" WidthRequest="300" x:Name="txtPassword"/>
+
+                    <Button Text="Login" WidthRequest="200"  Margin="0,80,0,20" x:Name="btnLogin" Clicked="btnLogin_Clicked"/>
+                </StackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
