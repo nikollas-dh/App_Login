@@ -3,10 +3,22 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Login.Home"
              Title="Home">
-    <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-    </VerticalStackLayout>
+
+    <CollectionView x:Name="listaItens" MinimumHeightRequest="200">
+        <CollectionView.ItemTemplate>
+            <DataTemplate>
+                <Border Stroke="Black" StrokeThickness="1" Margin="0,50,0,0" WidthRequest="500" Padding="15">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="10" />
+                    </Border.StrokeShape>
+                    <VerticalStackLayout>
+                        <Label Text="{Binding [title]}" FontSize="20" FontAttributes="Bold"/>
+                        <Label Text="{Binding [tipe]}" />
+                        <Label Text="{Binding [areas]}"/>
+                        <Label Text="{Binding [capacity]}"/>
+                    </VerticalStackLayout>
+                </Border>
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+    </CollectionView>
 </ContentPage>

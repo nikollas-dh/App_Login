@@ -37,7 +37,7 @@ namespace Api.Controllers
             }
         }
 
-        [HttpGet("lista{id:long}")]
+        [HttpGet("lista/{id:long}")]
         public IActionResult Lista([FromRoute]long id)
         {
             var list = ctx.Items.Where(u=>u.UserId == id)
