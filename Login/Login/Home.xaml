@@ -13,10 +13,11 @@
                     </Border.StrokeShape>
                     <VerticalStackLayout>
                         <Label Text="{Binding [title]}" FontSize="20" FontAttributes="Bold"/>
-                        <Label Text="{Binding [tipe]}" />
-                        <Label Text="{Binding [areas]}"/>
-                        <Label Text="{Binding [capacity]}"/>
-                    </VerticalStackLayout>
+                        <StackLayout>
+                            <Label Text="Last date of pricing: " HorizontalOptions="Start"/>
+                            <Label Text="{Binding [lastdate], TargetNullValue='Sem Data', FallbackValue='Sem Data'}"/>
+                        </StackLayout>
+                        </VerticalStackLayout>
                 </Border>
             </DataTemplate>
         </CollectionView.ItemTemplate>

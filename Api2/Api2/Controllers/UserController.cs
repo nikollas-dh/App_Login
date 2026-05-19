@@ -38,18 +38,21 @@ namespace Api.Controllers
         }
 
         [HttpGet("lista/{id:long}")]
-        public IActionResult Lista([FromRoute]long id)
+        public IActionResult Lista([FromRoute] long id)
         {
-            var list = ctx.Items.Where(u=>u.UserId == id)
-                .Select(u=> new
-                {
-                    Title = u.Title,
-                    Capacity = u.Capacity,
-                    Tipe = u.ItemType.Name,
-                    Areas = u.Area.Name
-                }).ToList();
+            var list = ctx.Items
+    .Where(u => u.UserId == id)
+    .Select(u => new
+    {
+        u.Title,
+        lastdate = u.ItemPrices.Any()
+            ? u.ItemPrices.Max(x => x.Date).ToString()
+            : null // <-- Mude de "" para null aqui
+    }).ToList();
+
 
             return Ok(list);
         }
+
     }
 }
